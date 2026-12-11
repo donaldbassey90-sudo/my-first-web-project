@@ -4,27 +4,216 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The professional portfolio of Faith Godwin Bassey, writer, self-publisher and aspiring web developer.">
   <title>Faith Godwin Bassey | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #172033;
+      line-height: 1.7;
+    }
+    header {
+      background: #101827;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .logo { font-size: 25px; font-weight: bold; color: #60a5fa; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 14px;
+    }
+    .hero {
+      background: #101827;
+      color: white;
+      padding: 100px 8%;
+      min-height: 430px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .eyebrow { color: #60a5fa; font-weight: bold; letter-spacing: 2px; }
+    h1 { font-size: clamp(36px, 7vw, 58px); line-height: 1.2; margin: 15px 0; }
+    .hero h2 { color: #cbd5e1; font-size: 21px; font-weight: normal; }
+    .hero p { color: #cbd5e1; max-width: 620px; margin: 20px 0; }
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 6px;
+      text-decoration: none;
+      width: fit-content;
+      margin-top: 10px;
+    }
+    section { padding: 70px 8%; }
+    .section-title { font-size: 30px; margin-bottom: 20px; }
+    .about { max-width: 750px; }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+    }
+    .card h3 { margin: 10px 0; color: #1d4ed8; }
+    .card p { color: #64748b; font-size: 15px; }
+    .skills {
+      background: #eaf0f8;
+    }
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .skill-list span {
+      background: white;
+      padding: 10px 17px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+    .contact { text-align: center; }
+    footer {
+      background: #101827;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+    @media(max-width: 600px) {
+      header { padding: 18px 5%; }
+      nav a { margin-left: 8px; font-size: 12px; }
+      .hero { padding: 75px 6%; }
+      section { padding: 55px 6%; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Faith Godwin Bassey</h1>
-  <h2>Aspiring Software Developer</h2>
 
-  <p>
-    I am an independent author and aspiring
-    technology professional interested in
-    software development and cybersecurity.
-  </p>
+<header>
+  <div class="logo">FGB.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <h2>My Interests</h2>
-  <ul>
-    <li>Software Development</li>
-    <li>Cybersecurity</li>
-    <li>Amazon KDP Publishing</li>
-  </ul>
+<main>
+  <section class="hero" id="home">
+    <div class="eyebrow">WELCOME TO MY PORTFOLIO</div>
+    <h1>Faith Godwin Bassey</h1>
+    <h2>Writer. Self-Publisher. Aspiring Web Developer.</h2>
+    <p>
+      I create meaningful written content, develop independent
+      publishing projects and explore the world of web development.
+      Welcome to my professional portfolio.
+    </p>
+    <a href="#projects" class="btn">Explore My Work</a>
+  </section>
 
-  <h2>My Goal</h2>
-  <p>Learning, creating and building a better future through technology.</p>
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+      <p>
+        Hello, I'm Faith Godwin Bassey. I am a writer,
+        independent self-publisher and aspiring web developer
+        with a passion for creativity, learning and digital
+        innovation.
+      </p>
+      <p>
+        Through writing, publishing and technology, I continue
+        to develop practical skills and create projects that
+        bring ideas to life. I believe in continuous learning
+        and turning knowledge into meaningful work.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <p>Some of the areas I am actively developing and working in.</p>
+
+    <div class="projects">
+      <div class="card">
+        <h3>Writing & eBooks</h3>
+        <p>
+          Developing informative eBooks, manuscripts and
+          professional writing samples.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Amazon KDP Publishing</h3>
+        <p>
+          Creating and publishing independent books,
+          including puzzle books and children's activity books.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>
+          Learning HTML, CSS and practical website development
+          through hands-on projects.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Digital Creativity</h3>
+        <p>
+          Exploring digital content creation, research and
+          creative storytelling.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2 class="section-title">My Skills & Interests</h2>
+    <div class="skill-list">
+      <span>Creative Writing</span>
+      <span>eBook Development</span>
+      <span>Amazon KDP</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>Research</span>
+      <span>Digital Publishing</span>
+      <span>Content Creation</span>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>
+      Interested in working together or discussing a project?
+      I'd be happy to connect.
+    </p>
+    <a class="btn"
+       href="https://www.linkedin.com/"
+       target="_blank">Connect on LinkedIn</a>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Faith Godwin Bassey. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
