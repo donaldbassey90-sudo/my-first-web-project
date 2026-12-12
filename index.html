@@ -4,47 +4,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The professional portfolio of Faith Godwin Bassey, writer, self-publisher and aspiring web developer.">
-  <title>Faith Godwin Bassey | Portfolio</title>
+  <meta name="description" content="Portfolio of Faith Godwin Bassey, writer, self-publisher and aspiring web developer.">
+  <title>Faith Godwin Bassey | Professional Portfolio</title>
+
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     html { scroll-behavior: smooth; }
+
     body {
       font-family: Arial, sans-serif;
       background: #f8fafc;
       color: #172033;
       line-height: 1.7;
     }
+
     header {
       background: #101827;
       color: white;
-      padding: 20px 8%;
+      padding: 20px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 15px;
     }
-    .logo { font-size: 25px; font-weight: bold; color: #60a5fa; }
+
+    .logo {
+      color: #60a5fa;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
     nav a {
       color: white;
       text-decoration: none;
-      margin-left: 16px;
       font-size: 14px;
     }
+
+    nav a:hover { color: #60a5fa; }
+
     .hero {
       background: #101827;
       color: white;
-      padding: 100px 8%;
-      min-height: 430px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
+      padding: 100px 7%;
     }
-    .eyebrow { color: #60a5fa; font-weight: bold; letter-spacing: 2px; }
-    h1 { font-size: clamp(36px, 7vw, 58px); line-height: 1.2; margin: 15px 0; }
-    .hero h2 { color: #cbd5e1; font-size: 21px; font-weight: normal; }
-    .hero p { color: #cbd5e1; max-width: 620px; margin: 20px 0; }
+
+    .eyebrow {
+      color: #60a5fa;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 7vw, 58px);
+      line-height: 1.2;
+      margin: 18px 0;
+    }
+
+    .hero h2 {
+      color: #cbd5e1;
+      font-size: 22px;
+      font-weight: normal;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      max-width: 650px;
+      margin: 20px 0;
+    }
+
     .btn {
       display: inline-block;
       background: #2563eb;
@@ -52,42 +91,101 @@
       padding: 12px 22px;
       border-radius: 6px;
       text-decoration: none;
-      width: fit-content;
-      margin-top: 10px;
+      margin-top: 12px;
     }
-    section { padding: 70px 8%; }
-    .section-title { font-size: 30px; margin-bottom: 20px; }
-    .about { max-width: 750px; }
+
+    .btn:hover { background: #1d4ed8; }
+
+    section {
+      padding: 70px 7%;
+      scroll-margin-top: 20px;
+    }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 18px;
+    }
+
+    .about {
+      max-width: 780px;
+    }
+
     .projects {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 22px;
       margin-top: 30px;
     }
+
     .card {
       background: white;
-      padding: 25px;
-      border-radius: 10px;
+      padding: 24px;
       border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
     }
-    .card h3 { margin: 10px 0; color: #1d4ed8; }
-    .card p { color: #64748b; font-size: 15px; }
+
+    .card h3 {
+      color: #1d4ed8;
+      margin: 14px 0 8px;
+    }
+
+    .card p {
+      color: #64748b;
+      font-size: 15px;
+    }
+
     .skills {
       background: #eaf0f8;
     }
+
     .skill-list {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
       margin-top: 20px;
     }
+
     .skill-list span {
       background: white;
       padding: 10px 17px;
       border-radius: 20px;
       font-size: 14px;
     }
-    .contact { text-align: center; }
+
+    .book-card {
+      background: white;
+      padding: 16px;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .book-cover {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .book-card h3 {
+      margin-top: 16px;
+      color: #1d4ed8;
+      font-size: 20px;
+    }
+
+    .book-card .btn {
+      align-self: flex-start;
+      margin-top: auto;
+    }
+
+    .contact {
+      text-align: center;
+      background: #eaf0f8;
+    }
+
     footer {
       background: #101827;
       color: #cbd5e1;
@@ -95,14 +193,17 @@
       padding: 25px;
       font-size: 14px;
     }
+
     @media(max-width: 600px) {
       header { padding: 18px 5%; }
-      nav a { margin-left: 8px; font-size: 12px; }
+      nav { gap: 10px; }
+      nav a { font-size: 12px; }
       .hero { padding: 75px 6%; }
       section { padding: 55px 6%; }
     }
   </style>
 </head>
+
 <body>
 
 <header>
@@ -110,51 +211,16 @@
   <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#publications">Books</a>
     <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
-<section id="publications">
-  <h2 class="section-title">My Published Books</h2>
-  <p>Explore my published books, available on Amazon.</p>
-
-  <div class="projects">
-
-    <div class="card">
-      <img src="IMG_8417.jpeg"
-           alt="Jolly Reindeer and Christmas Cheer book cover"
-           style="width:100%; height:auto; border-radius:6px;">
-      <h3>Jolly Reindeer & Christmas Cheer</h3>
-      <p>A Christmas coloring book for kids ages 6–10.</p>
-      <a class="btn" href="https://a.co/d/0ds02K1L"
-         target="_blank">View on Amazon</a>
-    </div>
-
-    <div class="card">
-      <img src="IMG_8418.jpeg"
-           alt="The Cozy Years Word Search book cover"
-           style="width:100%; height:auto; border-radius:6px;">
-      <h3>The Cozy Years Word Search</h3>
-      <p>Large-print nostalgic puzzles for adults and seniors.</p>
-      <a class="btn" href="https://a.co/d/0bIEbsDC"
-         target="_blank">View on Amazon</a>
-    </div>
-
-    <div class="card">
-      <img src="IMG_8419.jpeg"
-           alt="Large Print Christmas Word Search book cover"
-           style="width:100%; height:auto; border-radius:6px;">
-      <h3>Large Print Christmas Word Search</h3>
-      <p>100 festive puzzles with answer keys for adults and seniors.</p>
-      <a class="btn" href="https://a.co/d/09CTNJUG"
-         target="_blank">View on Amazon</a>
-    </div>
-
-  </div>
-</section>
-
 <main>
+
+  <!-- HOME -->
   <section class="hero" id="home">
     <div class="eyebrow">WELCOME TO MY PORTFOLIO</div>
     <h1>Faith Godwin Bassey</h1>
@@ -164,9 +230,10 @@
       publishing projects and explore the world of web development.
       Welcome to my professional portfolio.
     </p>
-    <a href="#projects" class="btn">Explore My Work</a>
+    <a href="#publications" class="btn">Explore My Work</a>
   </section>
 
+  <!-- ABOUT -->
   <section id="about">
     <h2 class="section-title">About Me</h2>
     <div class="about">
@@ -185,47 +252,11 @@
     </div>
   </section>
 
-  <section id="projects">
-    <h2 class="section-title">My Projects</h2>
-    <p>Some of the areas I am actively developing and working in.</p>
-
-    <div class="projects">
-      <div class="card">
-        <h3>Writing & eBooks</h3>
-        <p>
-          Developing informative eBooks, manuscripts and
-          professional writing samples.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Amazon KDP Publishing</h3>
-        <p>
-          Creating and publishing independent books,
-          including puzzle books and children's activity books.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Web Development</h3>
-        <p>
-          Learning HTML, CSS and practical website development
-          through hands-on projects.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Digital Creativity</h3>
-        <p>
-          Exploring digital content creation, research and
-          creative storytelling.
-        </p>
-      </div>
-    </div>
-  </section>
-
+  <!-- SKILLS -->
   <section class="skills" id="skills">
     <h2 class="section-title">My Skills & Interests</h2>
+    <p>Areas I am actively developing and working in.</p>
+
     <div class="skill-list">
       <span>Creative Writing</span>
       <span>eBook Development</span>
@@ -238,16 +269,116 @@
     </div>
   </section>
 
+  <!-- PUBLISHED BOOKS -->
+  <section id="publications">
+    <h2 class="section-title">My Published Books</h2>
+    <p>Explore my independently published books on Amazon.</p>
+
+    <div class="projects">
+
+      <div class="book-card">
+        <img class="book-cover"
+             src="IMG_8417.jpeg"
+             alt="Jolly Reindeer and Christmas Cheer original book cover">
+
+        <h3>Jolly Reindeer & Christmas Cheer</h3>
+        <p>A Christmas coloring book for children ages 6–10.</p>
+
+        <a class="btn"
+           href="https://a.co/d/0ds02K1L"
+           target="_blank"
+           rel="noopener noreferrer">View on Amazon</a>
+      </div>
+
+      <div class="book-card">
+        <img class="book-cover"
+             src="IMG_8418.jpeg"
+             alt="The Cozy Years Word Search original book cover">
+
+        <h3>The Cozy Years Word Search</h3>
+        <p>Large-print nostalgic puzzles for adults and seniors.</p>
+
+        <a class="btn"
+           href="https://a.co/d/0bIEbsDC"
+           target="_blank"
+           rel="noopener noreferrer">View on Amazon</a>
+      </div>
+
+      <div class="book-card">
+        <img class="book-cover"
+             src="IMG_8419.jpeg"
+             alt="Large Print Christmas Word Search original book cover">
+
+        <h3>Large Print Christmas Word Search</h3>
+        <p>100 festive puzzles with answer keys for adults and seniors.</p>
+
+        <a class="btn"
+           href="https://a.co/d/09CTNJUG"
+           target="_blank"
+           rel="noopener noreferrer">View on Amazon</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <p>Some of my ongoing creative and professional work.</p>
+
+    <div class="projects">
+
+      <div class="card">
+        <h3>eBook Writing</h3>
+        <p>
+          Developing informative manuscripts and practical
+          educational content, including Smart Money Habits
+          for Beginners.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>
+          Building websites and developing practical skills
+          in HTML, CSS and website design.
+        </p>
+        <a class="btn"
+           href="https://donaldbassey90-sudo.github.io/my-first-web-project/">
+           View My Website
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>Digital Creativity</h3>
+        <p>
+          Exploring digital content creation, research
+          and creative storytelling.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
   <section class="contact" id="contact">
     <h2 class="section-title">Let's Connect</h2>
     <p>
       Interested in working together or discussing a project?
       I'd be happy to connect.
     </p>
+
     <a class="btn"
        href="https://www.linkedin.com/"
-       target="_blank">Connect on LinkedIn</a>
+       target="_blank"
+       rel="noopener noreferrer">Visit LinkedIn</a>
+
+    <a class="btn"
+       href="https://github.com/donaldbassey90-sudo"
+       target="_blank"
+       rel="noopener noreferrer">Visit GitHub</a>
   </section>
+
 </main>
 
 <footer>
@@ -256,3 +387,4 @@
 
 </body>
 </html>
+
