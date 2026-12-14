@@ -645,5 +645,76 @@
   <p>© 2026 Faith Godwin Bassey. All rights reserved.</p>
 </footer>
 
+<script>
+  // PROJECT GALLERY FILTERS
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  const projectCards = document.querySelectorAll(".project-card");
+
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.filter;
+
+      filterButtons.forEach(item => item.classList.remove("active"));
+      button.classList.add("active");
+
+      projectCards.forEach(card => {
+        const category = card.dataset.category;
+
+        card.style.display =
+          filter === "all" || category === filter
+            ? ""
+            : "none";
+      });
+    });
+  });
+
+  // CASE STUDY MODALS
+  const modal = document.getElementById("case-study-modal");
+  const closeModal = document.getElementById("close-case-study");
+
+  const modalTitle = document.getElementById("modal-title");
+  const modalDescription = document.getElementById("modal-description");
+  const modalTech = document.getElementById("modal-tech");
+  const modalLive = document.getElementById("modal-live");
+  const modalGithub = document.getElementById("modal-github");
+
+  document.querySelectorAll(".case-study-trigger").forEach(button => {
+    button.addEventListener("click", () => {
+      modalTitle.textContent = button.dataset.title;
+      modalDescription.textContent = button.dataset.description;
+      modalTech.textContent = button.dataset.tech;
+
+      const live = button.dataset.live;
+      const github = button.dataset.github;
+
+      modalLive.hidden = !live;
+      modalGithub.hidden = !github;
+
+      if (live) modalLive.href = live;
+      if (github) modalGithub.href = github;
+
+      modal.hidden = false;
+    });
+  });
+
+  function hideCaseStudy() {
+    modal.hidden = true;
+  }
+
+  closeModal.addEventListener("click", hideCaseStudy);
+
+  modal.addEventListener("click", event => {
+    if (event.target === modal) {
+      hideCaseStudy();
+    }
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !modal.hidden) {
+      hideCaseStudy();
+    }
+  });
+</script>
+
 </body>
 </html>
