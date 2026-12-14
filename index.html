@@ -259,41 +259,67 @@
   </section>
 
 
+  
   <!-- ABOUT -->
   <section id="about">
     <h2 class="section-title">About Me</h2>
+
     <div class="about">
       <p>
-        Hello, I'm Faith Godwin Bassey. I am a writer,
+        Hello, I'm Faith Godwin Bassey, a writer,
         independent self-publisher and aspiring web developer
-        with a passion for creativity, learning and digital
-        innovation.
+        passionate about creativity, technology and continuous
+        learning.
       </p>
+
       <p>
-        Through writing, publishing and technology, I continue
-        to develop practical skills and create projects that
-        bring ideas to life. I believe in continuous learning
-        and turning knowledge into meaningful work.
+        I enjoy transforming ideas into meaningful projects,
+        from developing informative books and digital content
+        to building practical web applications using HTML,
+        CSS and JavaScript.
+      </p>
+
+      <p>
+        I am currently pursuing a Higher National Diploma
+        (HND) in Computer Engineering at Akwa Ibom State
+        Polytechnic. My interests include software development,
+        web technologies and cybersecurity.
+      </p>
+
+      <p>
+        My goal is to keep developing my technical and creative
+        abilities, contribute to meaningful projects and grow
+        into a skilled technology professional.
       </p>
     </div>
   </section>
 
+
+ 
   <!-- SKILLS -->
   <section class="skills" id="skills">
-    <h2 class="section-title">My Skills & Interests</h2>
-    <p>Areas I am actively developing and working in.</p>
+    <h2 class="section-title">Skills & Expertise</h2>
+    <p>
+      A growing combination of creative, technical and
+      digital skills that I continue to develop.
+    </p>
 
     <div class="skill-list">
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>JavaScript</span>
+      <span>Responsive Web Design</span>
       <span>Creative Writing</span>
       <span>eBook Development</span>
-      <span>Amazon KDP</span>
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>Research</span>
+      <span>Amazon KDP Publishing</span>
       <span>Digital Publishing</span>
+      <span>Research & Documentation</span>
       <span>Content Creation</span>
+      <span>GitHub</span>
+      <span>Problem Solving</span>
     </div>
   </section>
+
 
   <!-- PUBLISHED BOOKS -->
   <section id="publications">
@@ -364,76 +390,156 @@
     </div>
   </section>
 
+  
   <!-- PROJECTS -->
   <section id="projects">
-    <h2 class="section-title">My Projects</h2>
-    <p>Some of my ongoing creative and professional work.</p>
+    <h2 class="section-title">Featured Projects</h2>
+    <p>Explore my creative work and practical development projects.</p>
+
+    <!-- PROJECT FILTERS -->
+    <div class="project-filters">
+      <button class="filter-btn active" type="button" data-filter="all">All</button>
+      <button class="filter-btn" type="button" data-filter="web">Web Development</button>
+      <button class="filter-btn" type="button" data-filter="writing">Writing</button>
+      <button class="filter-btn" type="button" data-filter="creative">Creative Work</button>
+    </div>
 
     <div class="projects">
 
-      <div class="card">
+      <!-- EBOOK WRITING -->
+      <div class="card project-card" data-category="writing">
         <h3>eBook Writing</h3>
         <p>
           Developing informative manuscripts and practical
           educational content, including Smart Money Habits
           for Beginners.
         </p>
+        <p><strong>Focus:</strong> Writing, editing and digital publishing.</p>
+
         <a class="btn"
            href="Smart_Money_Habits_Writing_Sample.pdf"
-           target="_blank"
-           rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
           Read Writing Sample
         </a>
+
+        <button class="btn case-study-trigger" type="button"
+          data-title="eBook Writing"
+          data-description="An independent publishing project focused on creating informative, practical educational content. Smart Money Habits for Beginners is one of my published books."
+          data-tech="Research, manuscript development, editing and Amazon KDP"
+          data-live="Smart_Money_Habits_Writing_Sample.pdf"
+          data-github="">
+          View Case Study
+        </button>
       </div>
 
-      <div class="card">
-        <h3>Web Development</h3>
+      <!-- PORTFOLIO WEBSITE -->
+      <div class="card project-card" data-category="web">
+        <h3>Portfolio Website</h3>
         <p>
-          Building websites and developing practical skills
-          in HTML, CSS and website design.
+          A personal portfolio showcasing my writing,
+          publishing experience, skills and web development journey.
         </p>
+        <p><strong>Technologies:</strong> HTML and CSS.</p>
+
         <a class="btn"
-           href="https://donaldbassey90-sudo.github.io/my-first-web-project/">
-          View My Website
+           href="https://donaldbassey90-sudo.github.io/my-first-web-project/"
+           target="_blank" rel="noopener noreferrer">
+          View Website
         </a>
+
+        <button class="btn case-study-trigger" type="button"
+          data-title="Portfolio Website"
+          data-description="A personal website created to present my professional background, published books, writing samples and technical projects."
+          data-tech="HTML, CSS, GitHub Pages"
+          data-live="https://donaldbassey90-sudo.github.io/my-first-web-project/"
+          data-github="https://github.com/donaldbassey90-sudo/my-first-web-project">
+          View Case Study
+        </button>
       </div>
 
-      <div class="card">
+      <!-- PERSONAL EXPENSE TRACKER -->
+      <div class="card project-card" data-category="web">
+        <h3>Personal Expense Tracker</h3>
+        <p>
+          A responsive finance application for recording income,
+          tracking expenses, monitoring monthly balances
+          and understanding spending habits.
+        </p>
+        <p><strong>Technologies:</strong> HTML, CSS and JavaScript.</p>
+
+        <a class="btn"
+           href="https://donaldbassey90-sudo.github.io/personal-expense-tracker/"
+           target="_blank" rel="noopener noreferrer">
+          Live Demo
+        </a>
+
+        <a class="btn"
+           href="https://github.com/donaldbassey90-sudo/personal-expense-tracker"
+           target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+
+        <button class="btn case-study-trigger" type="button"
+          data-title="Personal Expense Tracker"
+          data-description="A responsive personal finance tool that records income and expenses, calculates balances, provides monthly summaries, filters transactions, displays spending charts and exports transaction records as CSV."
+          data-tech="HTML5, CSS3, JavaScript, Local Storage and GitHub Pages"
+          data-live="https://donaldbassey90-sudo.github.io/personal-expense-tracker/"
+          data-github="https://github.com/donaldbassey90-sudo/personal-expense-tracker">
+          View Case Study
+        </button>
+      </div>
+
+      <!-- DIGITAL CREATIVITY -->
+      <div class="card project-card" data-category="creative">
         <h3>Digital Creativity</h3>
         <p>
-          Exploring digital content creation, research
-          and creative storytelling.
+          Exploring digital content creation, research,
+          documentary storytelling and creative communication.
         </p>
+        <p><strong>Focus:</strong> Research and digital storytelling.</p>
+
+        <button class="btn case-study-trigger" type="button"
+          data-title="Digital Creativity"
+          data-description="An ongoing creative journey involving research, digital content creation and documentary storytelling."
+          data-tech="Research, content creation and storytelling"
+          data-live=""
+          data-github="">
+          View Case Study
+        </button>
       </div>
 
-<div class="card">
-  <h3>Personal Expense Tracker</h3>
-  <p>
-    A responsive finance management application
-    for tracking income, expenses, monthly balances
-    and spending habits. Includes transaction filters,
-    spending charts and CSV export.
-  </p>
-
-  <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
-
-  <a class="btn"
-     href="https://donaldbassey90-sudo.github.io/personal-expense-tracker/"
-     target="_blank"
-     rel="noopener noreferrer">
-    Live Demo
-  </a>
-
-  <a class="btn"
-     href="https://github.com/donaldbassey90-sudo/personal-expense-tracker"
-     target="_blank"
-     rel="noopener noreferrer">
-    GitHub
-  </a>
-</div>
-
     </div>
+
+    <!-- CASE STUDY MODAL -->
+    <div id="case-study-modal" class="case-study-modal" hidden>
+      <div class="case-study-content">
+        <button type="button" id="close-case-study"
+          class="close-modal" aria-label="Close case study">
+          &times;
+        </button>
+
+        <h2 id="modal-title">Project Title</h2>
+        <p id="modal-description"></p>
+
+        <h3>Technologies & Tools</h3>
+        <p id="modal-tech"></p>
+
+        <div class="modal-links">
+          <a id="modal-live" class="btn" href="#" target="_blank"
+             rel="noopener noreferrer" hidden>
+            Live Demo
+          </a>
+
+          <a id="modal-github" class="btn" href="#" target="_blank"
+             rel="noopener noreferrer" hidden>
+            GitHub Repository
+          </a>
+        </div>
+      </div>
+    </div>
+
   </section>
+
 
   <!-- PROFESSIONAL EXPERIENCE -->
   <section id="experience">
